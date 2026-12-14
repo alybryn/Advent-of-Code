@@ -71,7 +71,7 @@ def part1(parsed):
     start = 'r'
     count = 0
     for waypoint in parsed:
-        count += travel(start,waypoint)
+        count += dist_dict[(start,waypoint)]
         start = waypoint
     return count
 
