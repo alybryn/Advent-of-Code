@@ -9,6 +9,12 @@ if __name__ == "__main__":
     if len(sys.argv) < 2:
         print("Usage: populate.py [year]")
         exit()
+#     unexpected error: this does not match in expected circumstances
+#     using hard coded path, instead
+#     if ADVENT_OF_CODE_DIR.match('*vscode*'):
+    if ADVENT_OF_CODE_DIR.match('/home/vscode/Documents/programming/Advent of Code'):
+        print("please exit Dev Container")
+        exit()
     for year in sys.argv[1:]:
         # get arg
         # check arg?
