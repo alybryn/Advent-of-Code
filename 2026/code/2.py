@@ -27,6 +27,8 @@ def parse(puzzle_input):
     # parse the input
     return [line for line in puzzle_input]
 
+next_waypoint = {'r':'o','o':'y','y':'g','g':'b','b':'v','v':'r'}
+
 def part1(parsed):
     print(parsed)
     return 0
