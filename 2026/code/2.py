@@ -38,8 +38,12 @@ def travel(s,e):
     return count
 
 def part1(parsed):
-    print(parsed)
-    return 0
+    start = 'r'
+    count = 0
+    for waypoint in parsed:
+        count += travel(start,waypoint)
+        start = waypoint
+    return count
 
 def part2(parsed):
     return 0
