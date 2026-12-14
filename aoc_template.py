@@ -1,5 +1,5 @@
 DAY = 1
-YEAR = 2025
+YEAR = 2027
 
 START = f'/workspaces/programming/Advent of Code/{YEAR}'
 SAMPLE_PATH = f'{START}/sample/{DAY}.txt'
