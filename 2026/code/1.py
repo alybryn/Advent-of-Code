@@ -17,22 +17,32 @@ RUN = ONLY_SAMPLE
 import pathlib
 import sys
 
-SAMPLE_ANSWER_1 = None
+SAMPLE_ANSWER_1 = 186276
 SAMPLE_ANSWER_2 = None
 
 def parse(puzzle_input):
     # parse the input
     count = {}
-    for line in puzzle_input.split():
+    for l in puzzle_input.split():
+        line = int(l)
         if line in count:
-            count[line] = count[line] + 1
+            count[line] += 1
         else:
             count[line] = 1
     return count
 
+def mul_first_3_keys_in_dict(d):
+    ret = 1
+    c = 0
+    for k in d.keys():
+        ret = ret * k
+        c += 1
+        if c == 3: break
+    return ret
+
 def part1(parsed):
-    print(parsed)
-    return 0
+    count = dict(sorted(parsed.items(), key=lambda item: (item[1], item[0]),reverse=True))
+    return mul_first_3_keys_in_dict(count)
 
 def part2(parsed):
     return 0
