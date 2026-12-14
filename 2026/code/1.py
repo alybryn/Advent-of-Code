@@ -10,7 +10,7 @@ ONLY_SAMPLE = [SAMPLE_PATH]
 ONLY_DATA = [DATA_PATH]
 ALL = [SAMPLE_PATH, DATA_PATH]
 
-RUN = ONLY_SAMPLE
+RUN = ONLY_DATA
 
 # --------------------------------
 
@@ -18,7 +18,7 @@ import pathlib
 import sys
 
 SAMPLE_ANSWER_1 = 186276
-SAMPLE_ANSWER_2 = None
+SAMPLE_ANSWER_2 = 193050
 
 def parse(puzzle_input):
     # parse the input
@@ -45,7 +45,8 @@ def part1(parsed):
     return mul_first_3_keys_in_dict(count)
 
 def part2(parsed):
-    return 0
+    count = dict(sorted(parsed.items(), key=lambda item: (item[1], item[0])))
+    return mul_first_3_keys_in_dict(count)
 
 def solve(puzzle_input):
     data = parse(puzzle_input)
