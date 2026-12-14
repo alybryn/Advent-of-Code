@@ -76,7 +76,19 @@ def part1(parsed):
     return count
 
 def part2(parsed):
-    return 0
+    rem_instruct = parsed
+    count = 0
+    start = 'r'
+    while len(rem_instruct) > 0:
+        max_next = rem_instruct[0]
+        for i in range(len(rem_instruct)):
+            if dist_dict[(start,rem_instruct[i])] > dist_dict[(start,max_next)]:
+                max_next = rem_instruct[i]
+#        print(max_next)
+        rem_instruct.remove(max_next)
+        count += dist_dict[(start,max_next)]
+        start = max_next
+    return count
 
 def solve(puzzle_input):
     data = parse(puzzle_input)
