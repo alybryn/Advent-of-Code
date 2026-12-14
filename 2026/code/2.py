@@ -37,6 +37,33 @@ def travel(s,e):
         count += 1
     return count
 
+def hard_coded_dist_dict():
+    ret = {}
+    colors = ['r','o','y','g','b','v']
+    for c1 in colors:
+        for c2 in colors:
+            ret.update({(c1,c2):travel(c1,c2)})
+    print(ret)
+
+dis_dict = {('r', 'r'): 6, ('r', 'o'): 1, 
+            ('r', 'y'): 2, ('r', 'g'): 3, 
+            ('r', 'b'): 4, ('r', 'v'): 5, 
+            ('o', 'r'): 5, ('o', 'o'): 6, 
+            ('o', 'y'): 1, ('o', 'g'): 2, 
+            ('o', 'b'): 3, ('o', 'v'): 4, 
+            ('y', 'r'): 4, ('y', 'o'): 5, 
+            ('y', 'y'): 6, ('y', 'g'): 1, 
+            ('y', 'b'): 2, ('y', 'v'): 3, 
+            ('g', 'r'): 3, ('g', 'o'): 4, 
+            ('g', 'y'): 5, ('g', 'g'): 6, 
+            ('g', 'b'): 1, ('g', 'v'): 2, 
+            ('b', 'r'): 2, ('b', 'o'): 3, 
+            ('b', 'y'): 4, ('b', 'g'): 5, 
+            ('b', 'b'): 6, ('b', 'v'): 1, 
+            ('v', 'r'): 1, ('v', 'o'): 2, 
+            ('v', 'y'): 3, ('v', 'g'): 4, 
+            ('v', 'b'): 5, ('v', 'v'): 6}
+
 def part1(parsed):
     start = 'r'
     count = 0
