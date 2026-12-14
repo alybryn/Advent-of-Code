@@ -1,7 +1,7 @@
 DAY = 3
 YEAR = 2026
 
-START = f'/workspaces/programming/Advent of Code/{YEAR}'
+START = f'/workspaces/Advent of Code/{YEAR}'
 SAMPLE_PATH = f'{START}/sample/{DAY}.txt'
 DATA_PATH = f'{START}/data/{DAY}.txt'
 
