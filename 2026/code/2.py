@@ -44,7 +44,7 @@ def hard_coded_dist_dict():
             ret.update({(c1,c2):travel(c1,c2)})
     print(ret)
 
-dis_dict = {('r', 'r'): 6, ('r', 'o'): 1, 
+dist_dict = {('r', 'r'): 6, ('r', 'o'): 1, 
             ('r', 'y'): 2, ('r', 'g'): 3, 
             ('r', 'b'): 4, ('r', 'v'): 5, 
             ('o', 'r'): 5, ('o', 'o'): 6, 
