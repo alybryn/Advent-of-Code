@@ -22,7 +22,13 @@ SAMPLE_ANSWER_2 = None
 
 def parse(puzzle_input):
     # parse the input
-    return [line for line in puzzle_input.split()]
+    count = {}
+    for line in puzzle_input.split():
+        if line in count:
+            count[line] = count[line] + 1
+        else:
+            count[line] = 1
+    return count
 
 def part1(parsed):
     print(parsed)
