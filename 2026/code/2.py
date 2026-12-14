@@ -29,6 +29,14 @@ def parse(puzzle_input):
 
 next_waypoint = {'r':'o','o':'y','y':'g','g':'b','b':'v','v':'r'}
 
+def travel(s,e):
+    curr = next_waypoint.get(s)
+    count =1
+    while curr != e:
+        curr = next_waypoint.get(curr)
+        count += 1
+    return count
+
 def part1(parsed):
     print(parsed)
     return 0
