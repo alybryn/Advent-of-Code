@@ -17,14 +17,24 @@ RUN = ONLY_SAMPLE
 import pathlib
 import sys
 
-SAMPLE_ANSWER_1 = None
+SAMPLE_ANSWER_1 = 30
 SAMPLE_ANSWER_2 = None
 
 def parse(puzzle_input):
     # parse the input
-    return [line for line in puzzle_input.split()]
+    ret = set()
+    y = 0
+    for line in puzzle_input.split():
+        x = 0
+        for l in line:
+            if l == '#':
+                ret.add((x,y)
+            x += 1
+        y += 1
+    return (y, ret)
 
 def part1(parsed):
+    map_size, trees = parsed
     print(parsed)
     return 0
 
